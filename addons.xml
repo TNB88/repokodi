@@ -1,0 +1,9 @@
+<addons>
+  <addon id="plugin.video.abc" version="1.0.0" name="ABC Plugin">
+    ...
+  </addon>
+
+  <addon id="repository.binhrepo" version="1.0.0" name="Binh Repo">
+    ...
+  </addon>
+</addons>
